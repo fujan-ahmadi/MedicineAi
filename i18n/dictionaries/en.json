@@ -1,4 +1,7 @@
 {
   "howCanIHelpYou": "How can I help you?",
-  "askAnythingDot": "Ask Anything..."
+  "askAnythingDot": "Ask Anything...",
+  "loadingDot": "Loading...",
+  "loadingDescription": "Working on your answer...",
+  "newChat": "New Chat"
 }
