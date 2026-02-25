@@ -12,7 +12,7 @@ export default function ChatInput({onClick}: {
     const t = useTranslations();
     const [message, setMessage] = useState<string>("");
 
-    return <div className="container max-w-5xl mx-auto px-4">
+    return <div>
         <div className="relative">
             <Textarea placeholder={t('askAnythingDot')}
                       className="min-h-38"

@@ -3,6 +3,7 @@ import {getTranslations} from "next-intl/server";
 import {notFound} from "next/navigation";
 import {Button} from "@/components/ui/button";
 import {Plus} from "lucide-react";
+import ContinueChat from "@/components/continue-chat";
 
 export default async function Chat({params}: {
     params: Promise<{ sessionId: string }>
@@ -19,7 +20,7 @@ export default async function Chat({params}: {
 
     return <main className="mx-auto max-w-5xl container px-4"
                  style={{padding: '48px 0'}}>
-        <div className="flex flex-col gap-4">
+        <div className="flex flex-col gap-4 overflow-x-auto">
             <header className="flex justify-between items-center">
                 <h1 className="text-3xl text-primary">
                     {messages[0].sessionTitle}
@@ -37,6 +38,7 @@ export default async function Chat({params}: {
                     </li>
                 })}
             </ul>
+            <ContinueChat sessionId={sessionId}/>
         </div>
     </main>
 }

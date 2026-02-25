@@ -39,9 +39,11 @@ export default function Page() {
                        height={48}/>
                 <h1 className="text-3xl">{t('howCanIHelpYou')}</h1>
             </div>
-            <ChatInput onClick={(message: string) => {
-                mutate(message);
-            }}/>
+            <div className="container max-w-5xl mx-auto px-4">
+                <ChatInput onClick={(message: string) => {
+                    mutate(message);
+                }}/>
+            </div>
         </div>
         <Dialog open={isPending} onOpenChange={() => {
             abortRef.current?.abort();
