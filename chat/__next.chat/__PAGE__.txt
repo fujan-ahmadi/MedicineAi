@@ -1,0 +1,9 @@
+1:"$Sreact.fragment"
+2:I[47257,["/MedicineAi/_next/static/chunks/ff1a16fafef87110.js","/MedicineAi/_next/static/chunks/0bd6498bda341889.js"],"ClientPageRoot"]
+3:I[41222,["/MedicineAi/_next/static/chunks/03faf1b22fb81816.js","/MedicineAi/_next/static/chunks/d28d5ea1773ea268.js","/MedicineAi/_next/static/chunks/ff1a16fafef87110.js","/MedicineAi/_next/static/chunks/e8dce956b254b8c9.js","/MedicineAi/_next/static/chunks/c9dd5ff846f19daa.js"],"default"]
+6:I[97367,["/MedicineAi/_next/static/chunks/ff1a16fafef87110.js","/MedicineAi/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+0:{"buildId":"AMUH26Ee2bclPLxortTsj","rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/MedicineAi/_next/static/chunks/ff1a16fafef87110.js","async":true}],["$","script","script-1",{"src":"/MedicineAi/_next/static/chunks/e8dce956b254b8c9.js","async":true}],["$","script","script-2",{"src":"/MedicineAi/_next/static/chunks/c9dd5ff846f19daa.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"loading":null,"isPartial":false}
+4:{}
+5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
+8:null

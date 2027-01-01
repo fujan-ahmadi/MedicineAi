@@ -1,0 +1,5 @@
+:HL["/MedicineAi/_next/static/chunks/0d4a4fd7266c2225.css","style"]
+:HL["/MedicineAi/_next/static/media/geist-s.p.3b6cae6d.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/MedicineAi/_next/static/media/geist_mono-s.p.29207c2f.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/MedicineAi/_next/static/media/inter-s.p.db206357.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"buildId":"AMUH26Ee2bclPLxortTsj","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
